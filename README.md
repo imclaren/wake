@@ -336,6 +336,5 @@ with its virtual machines:
 
 ## Licence
 
-`README.md` and `vero-app.toml` have described the app as released under the
-MIT licence, but the repository has no `LICENSE` file that states the
-terms.
+The app is released under the MIT licence. The terms are in
+[LICENSE](LICENSE).
