@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "wake",
     platforms: [.macOS(.v13)],
-    dependencies: [.package(url: "https://github.com/imclaren/vero", from: "0.18.1")],
+    dependencies: [.package(url: "https://github.com/imclaren/vero", from: "0.19.0")],
     targets: [
         .executableTarget(
             name: "wake",

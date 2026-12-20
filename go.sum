@@ -1,4 +1,4 @@
-github.com/imclaren/vero v0.18.1 h1:9Go4W1Sc6867KY8bKrBFlwmuKesZvrFWGWlLpIW79ak=
-github.com/imclaren/vero v0.18.1/go.mod h1:3wU70b5WePwUaJrcON6xi5wGb6Brr0aJ9njzZjzvgOw=
-github.com/imclaren/vero/kit v0.18.3 h1:xP0WjMJYyMpZtitA0+IKJdwRjhYka+IkIv6RBWFS9RY=
-github.com/imclaren/vero/kit v0.18.3/go.mod h1:11I/a5lMkwbeDIrFd/fPA/LitalcXxKla80vyJKxdaY=
+github.com/imclaren/vero v0.19.0 h1:6lsNWrqmLkvNNvOqNE3MUGBGzOFEHVNlq5b6mKogJ9M=
+github.com/imclaren/vero v0.19.0/go.mod h1:3wU70b5WePwUaJrcON6xi5wGb6Brr0aJ9njzZjzvgOw=
+github.com/imclaren/vero/kit v0.19.0 h1:yjSI/ZGH8CNzAMu6litTG61vPZP+LfI9xzQxmWtJz5w=
+github.com/imclaren/vero/kit v0.19.0/go.mod h1:11I/a5lMkwbeDIrFd/fPA/LitalcXxKla80vyJKxdaY=
